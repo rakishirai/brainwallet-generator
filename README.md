@@ -1,3 +1,3 @@
 # brainwallet-generator
 
-Brainwallet Generator is an offline 
+Brainwallet Generator is an offline toolkit for wallet 
