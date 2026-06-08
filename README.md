@@ -1,3 +1,3 @@
 # brainwallet-generator
 
-Brainwallet Generator is an offline toolkit for wallet 
+Brainwallet Generator is an offline toolkit for wallet backup and key workflows. 
