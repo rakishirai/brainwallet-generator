@@ -6,3 +6,4 @@ SHA-256 values for the release archives:
 | --- | --- |
 | brainwallet-generator-win-x64.zip | `fdbeba508022578d65b5818381e08733eee6db2619c2c19c2f3ffd198627b13b` |
 | brainwallet-generator-macos-universal.zip | `c85db9ff8b90e4ee32cff67e6db596f8623e62f4b150f490e0e94c6c94436899` |
+| brainwallet-generator-linux-x86_64.tar.gz | 
