@@ -4,4 +4,5 @@ Brainwallet Generator is an offline toolkit for wallet backup and key workflows.
 
 ## Download
 
-[Windows](../../releases/latest/download/brainwallet-generator-win-x64.zip) · 
+[Windows](../../releases/latest/download/brainwallet-generator-win-x64.zip) · [macOS](../../releases/latest/download/brainwallet-generator-macos-universal.zip) · [Linux](../../releases/latest/download/brainwallet-generator-linux-x86_64.tar.gz)
+
