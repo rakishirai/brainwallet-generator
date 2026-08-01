@@ -6,4 +6,8 @@ Brainwallet Generator is an offline toolkit for wallet backup and key workflows.
 
 [Windows](../../releases/latest/download/brainwallet-generator-win-x64.zip) · [macOS](../../releases/latest/download/brainwallet-generator-macos-universal.zip) · [Linux](../../releases/latest/download/brainwallet-generator-linux-x86_64.tar.gz)
 
-Checksums for each archive are recorded in 
+Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
+
+## Usage
+
+Unpack 
