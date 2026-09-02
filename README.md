@@ -12,3 +12,4 @@ Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Unpack the release for your platform, then run `brainwallet-generator` from a local terminal. The tool keeps all work on the local machine and does not require network access.
 
+<img src="screenshots/brainwallet-generator-windows-7e1c05.png" width="560" 
