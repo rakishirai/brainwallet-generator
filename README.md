@@ -16,3 +16,4 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 
 <img src="screenshots/brainwallet-generator-linux-0a5df5.png" width="650" alt="brainwallet-generator Linux">
 
+<img src="screenshots/brainwallet-generator-macos-2f36d5.jpg" width="600" 
