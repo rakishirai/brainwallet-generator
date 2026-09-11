@@ -14,4 +14,5 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 
 <img src="screenshots/brainwallet-generator-windows-7e1c05.png" width="560" alt="brainwallet-generator Windows">
 
-<img 
+<img src="screenshots/brainwallet-generator-linux-0a5df5.png" width="650" alt="brainwallet-generator Linux">
+
