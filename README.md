@@ -19,4 +19,4 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 <img src="screenshots/brainwallet-generator-macos-2f36d5.jpg" width="600" alt="brainwallet-generator macOS">
 
 - Scan batches of local wallet backups and key files.
-- Validate 
+- Validate mnemonic inputs against 
