@@ -20,4 +20,8 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 
 - Scan batches of local wallet backups and key files.
 - Validate mnemonic inputs against BIP39 formatting rules.
-- Run offline recovery checks without network 
+- Run offline recovery checks without network access.
+
+## Output
+
+![brainwallet-generator 
