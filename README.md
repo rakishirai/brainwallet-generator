@@ -24,4 +24,6 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 
 ## Output
 
-![brainwallet-generator 
+![brainwallet-generator output summary](screenshots/brainwallet-generator-view1-d2ce0a.jpg)
+
+Each 
