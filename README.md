@@ -26,4 +26,8 @@ Unpack the release for your platform, then run `brainwallet-generator` from a lo
 
 ![brainwallet-generator output summary](screenshots/brainwallet-generator-view1-d2ce0a.jpg)
 
-Each run prints a concise status summary and writes results to the selected output path. For repeatable jobs, save the command arguments in a local script and keep input files in a dedicated folder. Check the exit status and review the generated report before archiving 
+Each run prints a concise status summary and writes results to the selected output path. For repeatable jobs, save the command arguments in a local script and keep input files in a dedicated folder. Check the exit status and review the generated report before archiving results.
+
+## Limitations
+
+- 
