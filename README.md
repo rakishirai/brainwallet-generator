@@ -30,4 +30,4 @@ Each run prints a concise status summary and writes results to the selected outp
 
 ## Limitations
 
-- Processes only local 
+- Processes only local files and supplied 
