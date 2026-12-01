@@ -30,4 +30,5 @@ Each run prints a concise status summary and writes results to the selected outp
 
 ## Limitations
 
-- Processes only local files and supplied 
+- Processes only local files and supplied text inputs.
+- Validation 
