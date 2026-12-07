@@ -32,4 +32,4 @@ Each run prints a concise status summary and writes results to the selected outp
 
 - Processes only local files and supplied text inputs.
 - Validation checks format, not the ownership of a wallet.
-- Store 
+- Store generated or recovered 
