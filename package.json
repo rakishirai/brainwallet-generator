@@ -1,0 +1,12 @@
+{
+  "name": "brainwalletgenerator",
+  "version": "1.0.0",
+  "description": "Offline brainwallet derivation, BIP39 format validation, and batch backup scanner",
+  "type": "module",
+  "bin": "./src/index.ts",
+  "scripts": {
+    "test": "node --experimental-strip-types --test",
+    "check": "node --experimental-strip-types --check src/index.ts"
+  },
+  "license": "MIT"
+}
